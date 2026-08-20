@@ -1,0 +1,30 @@
+# Dataset. train.zip is 145 MB and test.zip is 36 MB, so neither is committed.
+# See the Dataset section of the README for what belongs here.
+data/*
+!data/README.md
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Generated predictions, not useful without the leaderboard
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
