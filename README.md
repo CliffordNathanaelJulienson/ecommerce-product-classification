@@ -131,6 +131,6 @@ outputs/                                 generated submission files (gitignored)
 
 ## Notes
 
-Built during an introductory AI/ML course in summer 2026, on the hAIplay platform. This and a tabular classification project were my first two machine learning projects. The dataset came from the course, drawn from Shopee Code League 2020.
+Built during an introductory AI/ML course in summer 2026, on the hAIplay platform (hAIppy). This and a [tabular classification project](https://github.com/CliffordNathanaelJulienson/career-aspiration-prediction) were my first two machine learning projects. The dataset came from the course, drawn from Shopee Code League 2020.
 
 Licensed under the [MIT License](LICENSE).
