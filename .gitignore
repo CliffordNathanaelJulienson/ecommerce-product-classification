@@ -1,5 +1,5 @@
 # Dataset. train.zip is 145 MB and test.zip is 36 MB, so neither is committed.
-# See the Dataset section of the README for what belongs here.
+# See data/README.md for what belongs here.
 data/*
 !data/README.md
 
